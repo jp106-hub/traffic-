@@ -1,0 +1,11 @@
+# SMART CITY INTELLIGENCE REPORT,Test Traffic Report
+# Domain,traffic
+# Generated At,2026-11-27T17:23:30.860790+00:00
+
+--- SUMMARY METRICS ---
+total_records_analyzed,0
+total_vehicle_volume,0
+average_city_speed_kmh,0.0
+severe_gridlocks_detected,0
+
+--- DETAILED RECORDS ---

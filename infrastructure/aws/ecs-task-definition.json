@@ -1,0 +1,66 @@
+{
+  "family": "smart-city-intelligence-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "1024",
+  "memory": "2048",
+  "executionRoleArn": "arn:aws:iam::123456789012:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::123456789012:role/ecsTaskRole",
+  "containerDefinitions": [
+    {
+      "name": "smartcity-backend",
+      "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/smartcity-backend:latest",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 8000,
+          "hostPort": 8000,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
+        { "name": "DATABASE_URL", "value": "postgresql://smartcity:SuperSecurePass2024@smartcity-db.cluster-cxyz.us-east-1.rds.amazonaws.com:5432/smart_city" },
+        { "name": "SECRET_KEY", "value": "production-jwt-signing-secret-key-32-chars-long" },
+        { "name": "AWS_REGION", "value": "us-east-1" },
+        { "name": "AWS_S3_BUCKET", "value": "smartcity-municipal-reports-prod" },
+        { "name": "MQTT_BROKER_HOST", "value": "mosquitto.smartcity.local" },
+        { "name": "MQTT_BROKER_PORT", "value": "1883" },
+        { "name": "CORS_ORIGINS", "value": "https://smartcity.example.com" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/smart-city-backend",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "backend"
+        }
+      }
+    },
+    {
+      "name": "smartcity-frontend",
+      "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/smartcity-frontend:latest",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 80,
+          "hostPort": 80,
+          "protocol": "tcp"
+        }
+      ],
+      "dependsOn": [
+        {
+          "containerName": "smartcity-backend",
+          "condition": "START"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/smart-city-frontend",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "frontend"
+        }
+      }
+    }
+  ]
+}

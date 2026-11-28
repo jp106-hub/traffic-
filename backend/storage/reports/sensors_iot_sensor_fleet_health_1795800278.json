@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "report_title": "IoT Sensor Fleet Health",
+    "domain_type": "sensors",
+    "format": "json",
+    "zone_id": null,
+    "zone_name": "All Municipal Zones",
+    "date_range": "Current System Horizon",
+    "generated_at": "2026-11-27T17:24:38.080615+00:00"
+  },
+  "summary": {
+    "total_iot_sensors": 73,
+    "online_sensors": 60,
+    "maintenance_required": 13,
+    "offline_sensors": 0
+  },
+  "records": [
+    {
+      "id": 1,
+      "device_id": "SN-TRA-DT-01-001",
+      "name": "Downtown Central Traffic Sensor #1",
+      "type": "traffic",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.755004"
+    },
+    {
+      "id": 2,
+      "device_id": "SN-AIR-DT-01-002",
+      "name": "Downtown Central Air Quality Sensor #2",
+      "type": "air_quality",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 3,
+      "device_id": "SN-AIR-DT-01-003",
+      "name": "Downtown Central Air Quality Sensor #3",
+      "type": "air_quality",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 4,
+      "device_id": "SN-WEA-DT-01-004",
+      "name": "Downtown Central Weather Sensor #4",
+      "type": "weather",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 5,
+      "device_id": "SN-WAT-DT-01-005",
+      "name": "Downtown Central Water Sensor #5",
+      "type": "water",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 6,
+      "device_id": "SN-WAT-DT-01-006",
+      "name": "Downtown Central Water Sensor #6",
+      "type": "water",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 7,
+      "device_id": "SN-ELE-DT-01-007",
+      "name": "Downtown Central Electricity Sensor #7",
+      "type": "electricity",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 8,
+      "device_id": "SN-ELE-DT-01-008",
+      "name": "Downtown Central Electricity Sensor #8",
+      "type": "electricity",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 9,
+      "device_id": "SN-WAS-DT-01-009",
+      "name": "Downtown Central Waste Sensor #9",
+      "type": "waste",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 10,
+      "device_id": "SN-WAS-DT-01-010",
+      "name": "Downtown Central Waste Sensor #10",
+      "type": "waste",
+      "zone": "Downtown Central",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 11,
+      "device_id": "SN-TRA-IND-02-011",
+      "name": "Industrial District Traffic Sensor #11",
+      "type": "traffic",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 12,
+      "device_id": "SN-TRA-IND-02-012",
+      "name": "Industrial District Traffic Sensor #12",
+      "type": "traffic",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 13,
+      "device_id": "SN-AIR-IND-02-013",
+      "name": "Industrial District Air Quality Sensor #13",
+      "type": "air_quality",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 14,
+      "device_id": "SN-WEA-IND-02-014",
+      "name": "Industrial District Weather Sensor #14",
+      "type": "weather",
+      "zone": "Industrial District",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:22:53.770901"
+    },
+    {
+      "id": 15,
+      "device_id": "SN-WAT-IND-02-015",
+      "name": "Industrial District Water Sensor #15",
+      "type": "water",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 16,
+      "device_id": "SN-WAT-IND-02-016",
+      "name": "Industrial District Water Sensor #16",
+      "type": "water",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 17,
+      "device_id": "SN-ELE-IND-02-017",
+      "name": "Industrial District Electricity Sensor #17",
+      "type": "electricity",
+      "zone": "Industrial District",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:22:53.771470"
+    },
+    {
+      "id": 18,
+      "device_id": "SN-ELE-IND-02-018",
+      "name": "Industrial District Electricity Sensor #18",
+      "type": "electricity",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 19,
+      "device_id": "SN-WAS-IND-02-019",
+      "name": "Industrial District Waste Sensor #19",
+      "type": "waste",
+      "zone": "Industrial District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 20,
+      "device_id": "SN-TRA-RES-03-020",
+      "name": "Residential North Traffic Sensor #20",
+      "type": "traffic",
+      "zone": "Residential North",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 21,
+      "device_id": "SN-AIR-RES-03-021",
+      "name": "Residential North Air Quality Sensor #21",
+      "type": "air_quality",
+      "zone": "Residential North",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:12:53.773107"
+    },
+    {
+      "id": 22,
+      "device_id": "SN-WEA-RES-03-022",
+      "name": "Residential North Weather Sensor #22",
+      "type": "weather",
+      "zone": "Residential North",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 23,
+      "device_id": "SN-WAT-RES-03-023",
+      "name": "Residential North Water Sensor #23",
+      "type": "water",
+      "zone": "Residential North",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:17:53.773107"
+    },
+    {
+      "id": 24,
+      "device_id": "SN-WAT-RES-03-024",
+      "name": "Residential North Water Sensor #24",
+      "type": "water",
+      "zone": "Residential North",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 25,
+      "device_id": "SN-ELE-RES-03-025",
+      "name": "Residential North Electricity Sensor #25",
+      "type": "electricity",
+      "zone": "Residential North",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 26,
+      "device_id": "SN-WAS-RES-03-026",
+      "name": "Residential North Waste Sensor #26",
+      "type": "waste",
+      "zone": "Residential North",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:16:53.773107"
+    },
+    {
+      "id": 27,
+      "device_id": "SN-TRA-TECH-04-027",
+      "name": "Innovation Tech Park Traffic Sensor #27",
+      "type": "traffic",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 28,
+      "device_id": "SN-AIR-TECH-04-028",
+      "name": "Innovation Tech Park Air Quality Sensor #28",
+      "type": "air_quality",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 29,
+      "device_id": "SN-AIR-TECH-04-029",
+      "name": "Innovation Tech Park Air Quality Sensor #29",
+      "type": "air_quality",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 30,
+      "device_id": "SN-WEA-TECH-04-030",
+      "name": "Innovation Tech Park Weather Sensor #30",
+      "type": "weather",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 31,
+      "device_id": "SN-WEA-TECH-04-031",
+      "name": "Innovation Tech Park Weather Sensor #31",
+      "type": "weather",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 32,
+      "device_id": "SN-WAT-TECH-04-032",
+      "name": "Innovation Tech Park Water Sensor #32",
+      "type": "water",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 33,
+      "device_id": "SN-ELE-TECH-04-033",
+      "name": "Innovation Tech Park Electricity Sensor #33",
+      "type": "electricity",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 34,
+      "device_id": "SN-ELE-TECH-04-034",
+      "name": "Innovation Tech Park Electricity Sensor #34",
+      "type": "electricity",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 35,
+      "device_id": "SN-WAS-TECH-04-035",
+      "name": "Innovation Tech Park Waste Sensor #35",
+      "type": "waste",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 36,
+      "device_id": "SN-WAS-TECH-04-036",
+      "name": "Innovation Tech Park Waste Sensor #36",
+      "type": "waste",
+      "zone": "Innovation Tech Park",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 37,
+      "device_id": "SN-TRA-PRT-05-037",
+      "name": "Harbor & Port Traffic Sensor #37",
+      "type": "traffic",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 38,
+      "device_id": "SN-TRA-PRT-05-038",
+      "name": "Harbor & Port Traffic Sensor #38",
+      "type": "traffic",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 39,
+      "device_id": "SN-AIR-PRT-05-039",
+      "name": "Harbor & Port Air Quality Sensor #39",
+      "type": "air_quality",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 40,
+      "device_id": "SN-AIR-PRT-05-040",
+      "name": "Harbor & Port Air Quality Sensor #40",
+      "type": "air_quality",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 41,
+      "device_id": "SN-WEA-PRT-05-041",
+      "name": "Harbor & Port Weather Sensor #41",
+      "type": "weather",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 42,
+      "device_id": "SN-WAT-PRT-05-042",
+      "name": "Harbor & Port Water Sensor #42",
+      "type": "water",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 43,
+      "device_id": "SN-WAT-PRT-05-043",
+      "name": "Harbor & Port Water Sensor #43",
+      "type": "water",
+      "zone": "Harbor & Port",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:09:53.776525"
+    },
+    {
+      "id": 44,
+      "device_id": "SN-ELE-PRT-05-044",
+      "name": "Harbor & Port Electricity Sensor #44",
+      "type": "electricity",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 45,
+      "device_id": "SN-WAS-PRT-05-045",
+      "name": "Harbor & Port Waste Sensor #45",
+      "type": "waste",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 46,
+      "device_id": "SN-WAS-PRT-05-046",
+      "name": "Harbor & Port Waste Sensor #46",
+      "type": "waste",
+      "zone": "Harbor & Port",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 47,
+      "device_id": "SN-TRA-ECO-06-047",
+      "name": "Greenwood Eco Zone Traffic Sensor #47",
+      "type": "traffic",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 48,
+      "device_id": "SN-AIR-ECO-06-048",
+      "name": "Greenwood Eco Zone Air Quality Sensor #48",
+      "type": "air_quality",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 49,
+      "device_id": "SN-AIR-ECO-06-049",
+      "name": "Greenwood Eco Zone Air Quality Sensor #49",
+      "type": "air_quality",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 50,
+      "device_id": "SN-WEA-ECO-06-050",
+      "name": "Greenwood Eco Zone Weather Sensor #50",
+      "type": "weather",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 51,
+      "device_id": "SN-WEA-ECO-06-051",
+      "name": "Greenwood Eco Zone Weather Sensor #51",
+      "type": "weather",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 52,
+      "device_id": "SN-WAT-ECO-06-052",
+      "name": "Greenwood Eco Zone Water Sensor #52",
+      "type": "water",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 53,
+      "device_id": "SN-WAT-ECO-06-053",
+      "name": "Greenwood Eco Zone Water Sensor #53",
+      "type": "water",
+      "zone": "Greenwood Eco Zone",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:16:53.778164"
+    },
+    {
+      "id": 54,
+      "device_id": "SN-ELE-ECO-06-054",
+      "name": "Greenwood Eco Zone Electricity Sensor #54",
+      "type": "electricity",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 55,
+      "device_id": "SN-WAS-ECO-06-055",
+      "name": "Greenwood Eco Zone Waste Sensor #55",
+      "type": "waste",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 56,
+      "device_id": "SN-WAS-ECO-06-056",
+      "name": "Greenwood Eco Zone Waste Sensor #56",
+      "type": "waste",
+      "zone": "Greenwood Eco Zone",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 57,
+      "device_id": "SN-TRA-EDU-07-057",
+      "name": "University Campus District Traffic Sensor #57",
+      "type": "traffic",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 58,
+      "device_id": "SN-TRA-EDU-07-058",
+      "name": "University Campus District Traffic Sensor #58",
+      "type": "traffic",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 59,
+      "device_id": "SN-AIR-EDU-07-059",
+      "name": "University Campus District Air Quality Sensor #59",
+      "type": "air_quality",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 60,
+      "device_id": "SN-WEA-EDU-07-060",
+      "name": "University Campus District Weather Sensor #60",
+      "type": "weather",
+      "zone": "University Campus District",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:20:53.779923"
+    },
+    {
+      "id": 61,
+      "device_id": "SN-WEA-EDU-07-061",
+      "name": "University Campus District Weather Sensor #61",
+      "type": "weather",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 62,
+      "device_id": "SN-WAT-EDU-07-062",
+      "name": "University Campus District Water Sensor #62",
+      "type": "water",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 63,
+      "device_id": "SN-ELE-EDU-07-063",
+      "name": "University Campus District Electricity Sensor #63",
+      "type": "electricity",
+      "zone": "University Campus District",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:15:53.779923"
+    },
+    {
+      "id": 64,
+      "device_id": "SN-ELE-EDU-07-064",
+      "name": "University Campus District Electricity Sensor #64",
+      "type": "electricity",
+      "zone": "University Campus District",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:21:53.779923"
+    },
+    {
+      "id": 65,
+      "device_id": "SN-WAS-EDU-07-065",
+      "name": "University Campus District Waste Sensor #65",
+      "type": "waste",
+      "zone": "University Campus District",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 66,
+      "device_id": "SN-TRA-COM-08-066",
+      "name": "Southside Commercial Plaza Traffic Sensor #66",
+      "type": "traffic",
+      "zone": "Southside Commercial Plaza",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 67,
+      "device_id": "SN-AIR-COM-08-067",
+      "name": "Southside Commercial Plaza Air Quality Sensor #67",
+      "type": "air_quality",
+      "zone": "Southside Commercial Plaza",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:21:53.781084"
+    },
+    {
+      "id": 68,
+      "device_id": "SN-WEA-COM-08-068",
+      "name": "Southside Commercial Plaza Weather Sensor #68",
+      "type": "weather",
+      "zone": "Southside Commercial Plaza",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 69,
+      "device_id": "SN-WEA-COM-08-069",
+      "name": "Southside Commercial Plaza Weather Sensor #69",
+      "type": "weather",
+      "zone": "Southside Commercial Plaza",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 70,
+      "device_id": "SN-WAT-COM-08-070",
+      "name": "Southside Commercial Plaza Water Sensor #70",
+      "type": "water",
+      "zone": "Southside Commercial Plaza",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:21:53.781084"
+    },
+    {
+      "id": 71,
+      "device_id": "SN-ELE-COM-08-071",
+      "name": "Southside Commercial Plaza Electricity Sensor #71",
+      "type": "electricity",
+      "zone": "Southside Commercial Plaza",
+      "status": "maintenance",
+      "last_reading": "2026-11-27T17:08:53.781084"
+    },
+    {
+      "id": 72,
+      "device_id": "SN-ELE-COM-08-072",
+      "name": "Southside Commercial Plaza Electricity Sensor #72",
+      "type": "electricity",
+      "zone": "Southside Commercial Plaza",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    },
+    {
+      "id": 73,
+      "device_id": "SN-WAS-COM-08-073",
+      "name": "Southside Commercial Plaza Waste Sensor #73",
+      "type": "waste",
+      "zone": "Southside Commercial Plaza",
+      "status": "active",
+      "last_reading": "2026-11-27T17:24:37.691341"
+    }
+  ]
+}

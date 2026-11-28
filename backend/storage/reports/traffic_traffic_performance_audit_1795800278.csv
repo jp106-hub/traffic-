@@ -1,0 +1,62 @@
+# SMART CITY INTELLIGENCE REPORT,Traffic Performance Audit
+# Domain,traffic
+# Generated At,2026-11-27T17:24:38.049920+00:00
+
+--- SUMMARY METRICS ---
+total_records_analyzed,50
+total_vehicle_volume,58618
+average_city_speed_kmh,45.0
+severe_gridlocks_detected,10
+
+--- DETAILED RECORDS ---
+id,zone,vehicle_count,avg_speed,congestion_level,road_condition,timestamp
+41,Industrial District,376,40.9,high,dry,2026-11-27T17:24:37.691341
+42,Industrial District,551,72.0,severe,wet,2026-11-27T17:24:37.691341
+43,Residential North,279,64.0,moderate,dry,2026-11-27T17:24:37.691341
+44,Innovation Tech Park,357,46.0,high,dry,2026-11-27T17:24:37.691341
+45,Harbor & Port,478,66.1,severe,wet,2026-11-27T17:24:37.691341
+46,Harbor & Port,416,19.7,severe,dry,2026-11-27T17:24:37.691341
+47,Greenwood Eco Zone,291,84.8,moderate,dry,2026-11-27T17:24:37.691341
+48,University Campus District,300,81.4,moderate,dry,2026-11-27T17:24:37.691341
+49,University Campus District,377,50.3,high,wet,2026-11-27T17:24:37.691341
+50,Southside Commercial Plaza,410,24.3,severe,dry,2026-11-27T17:24:37.691341
+29,University Campus District,1316,19.7,severe,Construction,2026-11-25T12:23:53.887162
+33,Industrial District,2192,46.1,moderate,Construction,2026-11-22T19:23:53.887162
+11,University Campus District,2353,22.1,high,Construction,2026-11-21T23:23:53.887162
+35,Industrial District,1383,20.4,high,Wet,2026-11-21T22:23:53.887162
+5,Industrial District,1745,68.1,high,Wet,2026-11-21T16:23:53.887162
+37,Greenwood Eco Zone,1869,72.5,high,Wet,2026-11-21T15:23:53.887162
+26,Downtown Central,218,56.2,moderate,Construction,2026-11-20T20:23:53.887162
+15,Innovation Tech Park,1915,26.0,low,Wet,2026-11-19T07:23:53.887162
+38,Downtown Central,221,35.2,low,Good,2026-11-19T07:23:53.887162
+36,University Campus District,750,52.9,severe,Construction,2026-11-19T02:23:53.887162
+3,Southside Commercial Plaza,2111,49.3,moderate,Construction,2026-11-18T22:23:53.887162
+20,Downtown Central,987,24.1,moderate,Wet,2026-11-18T22:23:53.887162
+8,Greenwood Eco Zone,1018,23.7,high,Wet,2026-11-17T19:23:53.887162
+1,Southside Commercial Plaza,702,44.9,severe,Construction,2026-11-16T18:23:53.887162
+23,Harbor & Port,2101,23.7,moderate,Good,2026-11-16T18:23:53.887162
+13,Industrial District,718,51.1,high,Good,2026-11-13T23:23:53.887162
+7,Harbor & Port,943,71.0,moderate,Good,2026-11-12T18:23:53.887162
+34,Harbor & Port,1019,36.0,moderate,Good,2026-11-12T05:23:53.887162
+28,Innovation Tech Park,759,20.6,severe,Dry,2026-11-12T03:23:53.887162
+14,University Campus District,785,20.9,low,Good,2026-11-11T20:23:53.887162
+10,Innovation Tech Park,1860,17.8,high,Construction,2026-11-10T13:23:53.887162
+6,Downtown Central,1388,72.8,severe,Dry,2026-11-07T23:23:53.887162
+16,Harbor & Port,1531,40.9,high,Construction,2026-11-07T14:23:53.887162
+30,Industrial District,959,60.2,high,Wet,2026-11-07T02:23:53.887162
+4,Downtown Central,933,36.7,low,Dry,2026-11-06T15:23:53.887162
+32,University Campus District,2148,59.6,high,Wet,2026-11-06T06:23:53.887162
+9,Residential North,945,71.2,high,Dry,2026-11-05T21:23:53.887162
+2,Harbor & Port,1278,26.4,severe,Construction,2026-11-05T17:23:53.887162
+12,Innovation Tech Park,860,44.9,low,Construction,2026-11-03T04:23:53.887162
+17,Downtown Central,2045,64.6,high,Good,2026-11-02T08:23:53.887162
+31,Greenwood Eco Zone,2322,20.8,high,Dry,2026-11-01T21:23:53.887162
+39,Industrial District,1463,72.2,high,Wet,2026-11-01T18:23:53.887162
+18,Downtown Central,1734,56.4,high,Construction,2026-10-30T16:23:53.887162
+21,University Campus District,1686,42.6,low,Dry,2026-10-30T14:23:53.887162
+25,University Campus District,953,50.1,low,Dry,2026-10-30T06:23:53.887162
+22,Harbor & Port,1206,41.8,low,Construction,2026-10-29T16:23:53.887162
+24,Residential North,1835,58.5,low,Dry,2026-10-29T03:23:53.887162
+27,Greenwood Eco Zone,1746,20.6,low,Wet,2026-10-29T01:23:53.887162
+40,Southside Commercial Plaza,1765,34.3,low,Dry,2026-10-28T18:23:53.887162
+19,Downtown Central,1021,21.9,low,Wet,2026-10-27T23:23:53.887162
